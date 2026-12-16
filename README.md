@@ -1216,4 +1216,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Mayanktiwari2103/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Mayanktiwari2103/Leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
