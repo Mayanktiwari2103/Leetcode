@@ -18,11 +18,12 @@ class Solution {
         ArrayList<Integer> ls=new ArrayList<>();
         inorder(root,ls);
         return ls;
-        
+
     }
-    void inorder(TreeNode root,List<Integer> ls){
+
+    private void inorder(TreeNode root, ArrayList<Integer> ls){
         if(root==null){
-            return;
+            return ;
         }
         inorder(root.left,ls);
         ls.add(root.val);
