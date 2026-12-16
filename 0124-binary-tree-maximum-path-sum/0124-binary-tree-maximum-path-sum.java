@@ -16,17 +16,19 @@
 class Solution {
     int sum=Integer.MIN_VALUE;
     public int maxPathSum(TreeNode root) {
-      sum(root);
+      pathsum(root);
       return sum;
     } 
 
-    private int sum(TreeNode root){
+    private int pathsum(TreeNode root){
         if(root==null) return 0;
-        int left=sum(root.left);
-        int right=sum(root.right);
-        if(left<0) left= 0;
-        if(right < 0) right= 0;
-        sum=Math.max(sum,root.val+left+right);
-        return root.val+ Math.max(left,right);
-    }  
+        int left=pathsum(root.left);
+        int right=pathsum(root.right);
+        if(left<0) left=0;
+        if(right<0) right=0;
+        sum=Math.max(sum,left+right+root.val);
+        return Math.max(left,right)+root.val;
+    }
+
+    
 }
