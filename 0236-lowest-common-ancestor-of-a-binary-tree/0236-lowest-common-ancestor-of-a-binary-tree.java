@@ -19,9 +19,10 @@ class Solution {
         else if(right==null){
             return left;
         }
-        else {
+        else{
             return root;
         }
+
 
     }
 }
