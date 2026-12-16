@@ -11,7 +11,6 @@
 class Solution {
     public boolean isPalindrome(ListNode head) {
         if(head==null) return false;
-
         ListNode slow=head;
         ListNode fast=head;
         while(fast!=null && fast.next!=null){
@@ -21,21 +20,19 @@ class Solution {
         ListNode prev=null;
         ListNode temp=slow;
         while(temp!=null){
-            ListNode front=temp.next;
+            ListNode next=temp.next;
             temp.next=prev;
             prev=temp;
-            temp=front;
+            temp=next;
         }
-
-        ListNode first=head;
-        ListNode second=prev;
-
-        while(second!=null){
-            if(first.val!=second.val){
+        ListNode curr=prev;
+         temp=head;
+        while(curr!=null){
+            if(curr.val!=temp.val){
                 return false;
             }
-            first=first.next;
-            second=second.next;
+            curr=curr.next;
+            temp=temp.next;
         }
         return true;
     }
