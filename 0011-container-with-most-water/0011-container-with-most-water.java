@@ -3,18 +3,18 @@ class Solution {
        int n=height.length;
        int l=0;
        int r=n-1;
+       int area=0;
        int maxarea=0;
-       while(l<r){
-         int length=Math.min(height[l],height[r]);
-         int width=r-l;
-         maxarea=Math.max(maxarea, length*width);
-
-         if(height[l] < height[r]){
+        while(l<r){
+          if(height[l]<=height[r]){
+            area=height[l]*(r-l);
             l++;
-         }
-         else{
+          }
+          else{
+            area=height[r]*(r-l);
             r--;
-         }
+          }
+          maxarea=Math.max(area,maxarea);
         }
         return maxarea;
     }
